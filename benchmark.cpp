@@ -65,15 +65,15 @@ void runBenchmarks() {
     };
 
     vector<string> datasetFiles = {
-        "Combinations_of_ascending_and_descending_two_sub_arrays-input1000.txt",
-        "Combinations_of_ascending_and_descending_two_sub_arrays-input-10000.txt",
-        "Combinations_of_ascending_and_descending_two_sub_arrays-input20000.txt",
-        "Combinations_of_ascending_and_descending_two_sub_arrays-input50000.txt",
-        "Combinations_of_ascending_and_descending_two_sub_arrays-input100000.txt",
-        "Combinations_of_ascending_and_descending_two_sub_arrays-input125000.txt",
-        "Combinations_of_ascending_and_descending_two_sub_arrays-input250000.txt",
-        "Combinations_of_ascending_and_descending_two_sub_arrays-input1000000.txt",
-        "Combinations_of_ascending_and_descending_two_sub_arrays-input4000000.txt"
+        "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input1000.txt",
+        "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input-10000.txt",
+        "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input20000.txt",
+        "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input50000.txt",
+        "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input100000.txt",
+        "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input125000.txt",
+        "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input250000.txt",
+        "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input1000000.txt",
+        "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input4000000.txt"
     };
 
     int runs = 5;
