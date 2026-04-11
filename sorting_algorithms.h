@@ -14,6 +14,7 @@ void insertionSort(vector<int>& arr,SortStats& stats);
 void mergeSort(vector<int>& arr,SortStats& stats);
 void quickSort(vector<int>& arr,SortStats& stats);
 void heapSort(vector<int>& arr,SortStats& stats);
+void stdSortWrapper(vector<int>& arr, SortStats& stats);
 
 
 

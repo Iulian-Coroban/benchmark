@@ -192,3 +192,10 @@ void heapSort(vector<int>& v, SortStats& stats) {
         heapify(v, i, 0, stats);
     }
 }
+
+//std::sort din c++
+
+void stdSortWrapper(vector<int>& arr, SortStats& stats)
+{
+    sort(arr.begin(), arr.end());
+}
