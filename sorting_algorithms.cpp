@@ -127,18 +127,27 @@ void mergeSort(vector<int>& v, SortStats& stats) {
 
 // Quick Sort
 
-int partition(vector<int>& arr, int low, int high, SortStats& stats) {
+int partition(vector<int>& arr, int low, int high, SortStats& stats){
+
+    int mid = low + (high - low) / 2;
+    swap(arr[mid], arr[high]);
 
     int pivot = arr[high];
     int i = low - 1;
 
     for (int j = low; j <= high - 1; j++) {
+        
+        stats.comparations++;
+        
         if (arr[j] < pivot) {
             i++;
             swap(arr[i], arr[j]);
+            stats.swaps++;
         }
     }
+    
     swap(arr[i + 1], arr[high]);  
+    stats.swaps++;
     return i + 1;
 }
 

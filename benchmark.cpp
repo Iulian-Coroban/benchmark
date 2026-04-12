@@ -73,7 +73,31 @@ void runBenchmarks() {
         "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input125000.txt",
         "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input250000.txt",
         "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input1000000.txt",
-        "datasetFiles/Combinations_of_ascending_and_descending_two_sub_arrays-input4000000.txt"
+        "datasetFiles/random_100.txt",
+        "datasetFiles/random_1000.txt",
+        "datasetFiles/random_10000.txt",
+        "datasetFiles/random_100000.txt",
+        "datasetFiles/random_1000000.txt",
+        "datasetFiles/sorted_100.txt",
+        "datasetFiles/sorted_1000.txt",
+        "datasetFiles/sorted_10000.txt",
+        "datasetFiles/sorted_100000.txt",
+        "datasetFiles/sorted_1000000.txt",
+        "datasetFiles/reversed_100.txt",
+        "datasetFiles/reversed_1000.txt",
+        "datasetFiles/reversed_10000.txt",
+        "datasetFiles/reversed_100000.txt",
+        "datasetFiles/reversed_1000000.txt",
+        "datasetFiles/nearly_sorted_100.txt",
+        "datasetFiles/nearly_sorted_1000.txt",
+        "datasetFiles/nearly_sorted_10000.txt",
+        "datasetFiles/nearly_sorted_100000.txt",
+        "datasetFiles/nearly_sorted_1000000.txt",
+        "datasetFiles/duplicates_100.txt",
+        "datasetFiles/duplicates_1000.txt",
+        "datasetFiles/duplicates_10000.txt",
+        "datasetFiles/duplicates_100000.txt",
+        "datasetFiles/duplicates_1000000.txt"
     };
 
     int runs = 5;
