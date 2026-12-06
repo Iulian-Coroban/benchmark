@@ -1,0 +1,22 @@
+# C++ build output
+benchmark_app
+*.o
+*.obj
+*.exe
+*.out
+a.out
+
+# Python
+__pycache__/
+*.pyc
+
+# generated datasets (created by dataGenerator.py)
+datasetFiles/random_*.txt
+datasetFiles/sorted_*.txt
+datasetFiles/reversed_*.txt
+datasetFiles/duplicates_*.txt
+datasetFiles/nearly_sorted_*.txt
+
+# editors
+.vscode/
+.idea/
